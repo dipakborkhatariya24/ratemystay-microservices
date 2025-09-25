@@ -1,0 +1,20 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: HOTEL-SERVICE
+
+  config:
+    import: optional:configserver:http://localhost:8085
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/microservices
+    username: postgres
+    password: 240107
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
