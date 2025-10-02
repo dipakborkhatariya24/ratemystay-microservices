@@ -91,13 +91,6 @@ ratemystay-microservices/
 
 ---
 
-## 📑 API Documentation
-
-All API endpoints are documented and available in the Postman workspace:  
-👉 [Postman Collection Link](https://dipakborkhatariya.postman.co/workspace/dipak-borkhatariya's-Workspace~fbce9824-c73f-4e19-8a56-7d329432a446/collection/46712572-f57d384c-f655-41ab-b174-3834c41b8cd0?action=share&source=copy-link&creator=46712572)
-
----
-
 ## 🔧 Installation
 
 1. Clone the repository:  
